@@ -34,7 +34,7 @@ the bar; below the breakpoint the menu hides. Drag the demo narrower to see it.
   spread evenly
 - A middle item is only centred when the outer two are the same width
 
-## SCSS Variables (review)
+## SCSS Variables
 
 | Variable            | Default    | Description        |
 | ------------------- | ---------- | ------------------ |

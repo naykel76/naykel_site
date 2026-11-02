@@ -1,6 +1,6 @@
 # Sidebar + Main
 
-<p class="lead">A sidebar beside a main content area, with options for a responsive sidebar.</p>
+<p class="lead">A sidebar beside a main content area, with options for a responsive sidebar. A sidebar takes up space and the content moves over for it. For a panel that slides over the content, use a drawer.</p>
 
 ## Responsive with Hidden Sidebar (review)
 

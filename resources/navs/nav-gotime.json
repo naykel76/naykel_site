@@ -25,6 +25,10 @@
             {
                 "name": "Nav",
                 "route_name": "docs.gotime.components.nav"
+            },
+            {
+                "name": "Drawer",
+                "route_name": "docs.gotime.components.drawer"
             }
         ]
     },

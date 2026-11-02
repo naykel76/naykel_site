@@ -1,0 +1,10 @@
+{
+    "Alpine": {
+        "links": [
+            {
+                "name": "Things That Open and Close",
+                "route_name": "support.alpine.things-that-open-and-close"
+            }
+        ]
+    }
+}

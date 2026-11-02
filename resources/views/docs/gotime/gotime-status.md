@@ -23,7 +23,7 @@ component has not been implemented.
 | Dropdown menu            | review |
 | Collapsible menu         |        |
 | Sidebar                  |        |
-| Sidebar toggle           |        |
+| Drawer                   | ✅     |
 
 ## Supporting Components
 
@@ -43,5 +43,7 @@ Tracks each Gotime doc in this application. A doc is confirmed when all its
 | `installation.md`                          |        | Carried over with the install; not reviewed here             |
 | `core-concepts/component-architecture.md`  | ✅     | Pattern, example, file structure and registration confirmed against the button source |
 | [Nav component](components/nav.md) | ✅ | Documentation confirmed, including dropdown navbar composition, publishing and local layout selection. |
+| [Drawer](components/drawer.md) | ✅ | Toggle slot, header/footer, mobile navbar composition and base layout confirmed against source and verified drawer behaviour. |
 | [Nav JSON configuration](core-concepts/nav-json-configuration.md) | ✅     | Properties, nesting and import behaviour confirmed against NavDTO, NavItemDTO, RouteDTO, RouteBuilder and the nav templates. |
 | [Nav design guide](guides/nav-design-guide.md) | ✅ | Custom layout walkthrough, child menus, dropdown navbar composition, icons and permissions confirmed. |
+

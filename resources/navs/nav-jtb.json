@@ -14,6 +14,10 @@
     "Components": {
         "links": [
             {
+                "name": "Drawer",
+                "route_name": "docs.jtb.components.drawer"
+            },
+            {
                 "name": "Dropdown",
                 "route_name": "docs.jtb.components.dropdown"
             },

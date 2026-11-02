@@ -21,6 +21,11 @@
                     {
                         "name": "Creating a Naykel application",
                         "route_name": "docs.creating-a-naykel-application"
+                    },
+                    {
+                        "name": "Alpine",
+                        "route_name": "support.alpine.things-that-open-and-close",
+                        "exclude_route": true
                     }
                 ]
             }
