@@ -19,8 +19,8 @@ JTB example. Reuse confirmed coverage; inspect areas needed to establish
 compatibility or resolve uncertainty. Ask about intended behaviour only when it
 is unclear.
 
-Use the sequence and status conventions in the
-[Component Development Workflow](../resources/views/docs/component-development-workflow.md).
+Use the Package Review Procedure in the `code-review` skill for the review
+sequence and status conventions.
 The Gotime status file is `resources/views/docs/gotime/gotime-status.md`.
 
 ## Scope

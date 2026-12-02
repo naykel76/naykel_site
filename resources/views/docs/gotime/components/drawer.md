@@ -48,10 +48,8 @@ that shows the desktop menu.
 
     <x-gt-drawer label="Navigation">
         <x-slot:toggle>
-            <button type="button" class="btn md:hidden" x-on:click="open = !open"
-                :aria-expanded="open" aria-haspopup="dialog"
-                x-on:resize.window="if (!$el.getClientRects().length) open = false">
-                Menu
+            <button type="button" class="btn icon-only md:hidden" x-on:click="open = !open">
+                <x-gt-icon name="bars-3" class="wh-1.5" />
             </button>
         </x-slot:toggle>
 
@@ -60,8 +58,7 @@ that shows the desktop menu.
 </nav>
 ```
 
-The resize handler closes the drawer when its button becomes hidden. The drawer
-itself does not prescribe a breakpoint.
+The drawer itself does not prescribe a breakpoint.
 
 ## Properties
 

@@ -150,10 +150,6 @@ The icon-label component shows the item's name and, when `withIcons` is enabled,
 its icon. Add `withIcons` to your component call to enable it. The loop and `<li>`
 remain unchanged.
 
-```html +preview preview-class="bx"
-<x-gt-nav filename="nav-demo" layout="icons" withIcons />
-```
-
 ### Permissions
 
 In your custom layout, wrap the link's `<li>...</li>` element in a permission check:
@@ -167,10 +163,6 @@ In your custom layout, wrap the link's `<li>...</li>` element in a permission ch
 ```
 
 The loop still visits every item; `@canany` decides whether to display it.
-
-```html +preview preview-class="bx"
-<x-gt-nav filename="nav-demo" layout="permissions" />
-```
 
 To try filtering, temporarily add `"permissions": "access-admin"` to the About
 item in `nav-demo.json`. It should be hidden from a guest. Remove the temporary
