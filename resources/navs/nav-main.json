@@ -15,6 +15,18 @@
                 "route_name": "docs.jtb.installation"
             },
             {
+                "name": "NBW",
+                "exclude_route": true,
+                "children": [
+                    {
+                        "name": "3D Notes",
+                        "route_name": "nbw.3d-printing.notes",
+                        "view": "pages.nbw.3d-printing.notes",
+                        "layout": "gotime::components.layouts.markdown"
+                    }
+                ]
+            },
+            {
                 "name": "Documentation",
                 "exclude_route": true,
                 "children": [

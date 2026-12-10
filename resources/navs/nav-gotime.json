@@ -17,6 +17,10 @@
             {
                 "name": "Nav JSON Configuration",
                 "route_name": "docs.gotime.core-concepts.nav-json-configuration"
+            },
+            {
+                "name": "RouteBuilder",
+                "route_name": "docs.gotime.core-concepts.route-builder"
             }
         ]
     },
@@ -29,6 +33,10 @@
             {
                 "name": "Drawer",
                 "route_name": "docs.gotime.components.drawer"
+            },
+            {
+                "name": "Markdown (wip)",
+                "route_name": "docs.gotime.components.markdown"
             }
         ]
     },
@@ -37,6 +45,22 @@
             {
                 "name": "Nav Design Guide",
                 "route_name": "docs.gotime.guides.nav-design-guide"
+            },
+            {
+                "name": "Nav from JSON (wip)",
+                "route_name": "docs.gotime.guides.nav-from-json"
+            }
+        ]
+    },
+    "Markdown and Content": {
+        "links": [
+            {
+                "name": "Markdown and Code Rendering (wip)",
+                "route_name": "docs.gotime.markdown-and-content.markdown-and-code-rendering"
+            },
+            {
+                "name": "Markdown Containers (wip)",
+                "route_name": "docs.gotime.markdown-and-content.markdown-containers"
             }
         ]
     }

@@ -6,13 +6,14 @@ Extends the [shared component rules](../../nk-documentation-best-practices/rules
 
 Use this order as a starting point, including only sections the component needs:
 
-1. **Basic Usage** — what to add and what happens, using working defaults.
-2. **Customising** — common options before the full API; introduce one change per example.
-3. **Properties** — types, defaults and concise descriptions.
-4. **How It Works** — the component's data flow and responsibilities.
-5. **Building a Custom Layout (optional)** — explain extension points when the
+1. **Introduction (optional)** — context, prerequisites and supporting references needed before the first example.
+2. **Basic Usage** — what to add and what happens, using working defaults.
+3. **Customising** — common options before the full API; introduce one change per example.
+4. **Properties** — types, defaults and concise descriptions.
+5. **How It Works** — the component's data flow and responsibilities.
+6. **Building a Custom Layout (optional)** — explain extension points when the
    component's complexity warrants it; link to a walkthrough if one is needed.
-6. **Important Limits** — constraints that affect correct use.
+7. **Important Limits** — constraints that affect correct use.
 
 Explain actions in plain language before introducing implementation terms.
 Link to shared architecture and configuration references instead of repeating them.
