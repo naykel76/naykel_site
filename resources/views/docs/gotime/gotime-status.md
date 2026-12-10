@@ -50,7 +50,7 @@ Tracks each Gotime doc in this application. A doc is confirmed when all its
 | [Nav design guide](guides/nav-design-guide.md) | ✅ | Custom layout walkthrough, child menus, dropdown navbar composition, icons and permissions confirmed. |
 | [RouteBuilder](core-concepts/route-builder.md) | ✅ | Confirmed against RouteBuilder, RouteDTO and the current layouts. Defaults, custom views, layouts, Markdown and route exclusions reviewed and approved. |
 | [Markdown](components/markdown.md) | review | Migrated from the old site; file sources, layouts and rendering await review. |
-| [Nav from JSON](guides/nav-from-json.md) | review | Migrated from the old site; walkthrough awaits review through the content-page task. |
+| [Nav from JSON](guides/nav-from-json.md) | ✅ | JSON navigation, route registration, menu rendering, nested menus and imports reviewed and accepted. |
 | [Markdown and code rendering](markdown-and-content/markdown-and-code-rendering.md) | review | Migrated from the old site; code modes and examples await review. |
 | [Markdown containers](markdown-and-content/markdown-containers.md) | review | Migrated with the linked rendering documentation; awaiting review. |
 

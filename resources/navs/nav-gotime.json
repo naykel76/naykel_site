@@ -47,7 +47,7 @@
                 "route_name": "docs.gotime.guides.nav-design-guide"
             },
             {
-                "name": "Nav from JSON (wip)",
+                "name": "Nav from JSON",
                 "route_name": "docs.gotime.guides.nav-from-json"
             }
         ]
