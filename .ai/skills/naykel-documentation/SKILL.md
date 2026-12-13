@@ -1,9 +1,9 @@
 ---
 name: naykel-documentation
 description: >-
-  Use this skill whenever creating, updating, or structuring package
+  Use this skill whenever creating, updating, structuring, or migrating any
   documentation in the Naykel application. Do not wait for an explicit request
-  — if package documentation is being worked on, this skill applies.
+  — if documentation is being worked on, this skill applies.
 ---
 
 Extends `nk-documentation-best-practices` — apply both, this skill takes
@@ -29,3 +29,8 @@ navigation only — the rule files take precedence.
 - Progressive usage examples and reference structure
 - Copyable code versus preview data
 - Custom layouts, base components and walkthrough guides
+
+### Migrating Docs → `rules/migrating-docs.md`
+
+- Bringing docs over from the old site as needed
+- Review, then delete from the old site
