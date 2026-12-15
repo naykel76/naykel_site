@@ -35,8 +35,17 @@
                         "route_name": "docs.creating-a-naykel-application"
                     },
                     {
+                        "name": "Naykel development lifecycle",
+                        "route_name": "docs.naykel-development-lifecycle"
+                    },
+                    {
                         "name": "Alpine",
                         "route_name": "support.alpine.things-that-open-and-close",
+                        "exclude_route": true
+                    },
+                    {
+                        "name": "Laravel",
+                        "route_name": "support.laravel.mail",
                         "exclude_route": true
                     }
                 ]

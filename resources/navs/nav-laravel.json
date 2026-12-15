@@ -1,0 +1,10 @@
+{
+    "Laravel": {
+        "links": [
+            {
+                "name": "Mail",
+                "route_name": "support.laravel.mail"
+            }
+        ]
+    }
+}

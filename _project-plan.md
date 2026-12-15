@@ -1,141 +1,333 @@
 # Naykel Project Plan (review)
 
-## Current Position
-
-The fresh application is set up and the first increment, the navbar and drawer,
-is complete for its agreed site use. See [website status](_website-status.md).
-
-The old skills and prompts review has been set aside. Revisit specific problems
-if they arise during future work. No next website section has been selected.
-
 ## Project Goal
 
-Rebuild the website one section at a time, using each section to review, refine, and validate the packages and libraries that support it.
+- Rebuild the website one section at a time.
+- Use each section to review, refine and validate the packages that support it.
+- Use Naykel to regain control of unfinished work and bring its supporting
+  packages up to date and into alignment through real use.
+- Develop and test a reusable website discovery, design and build process. It
+  should support client discussions, recording answers and returning to
+  unfinished work. Client use comes later.
 
-Use Naykel as a practical development environment to regain control of unfinished work and bring its supporting packages up to date and into alignment through real use.
+## Requirements (review)
 
-Develop and test a reusable website discovery, design and build process alongside this work. The process should support client discussions, recording answers and returning to unfinished work.
-
-## Purpose and Audience (review)
-
-The immediate purpose is to document existing work. The initial reader is the developer maintaining it, expanding to developers and clients who need reference documentation for sites built with these packages.
-
-The first release is a working documentation site with content migrated incrementally. Business promotion is a longer-term goal.
-
-## Functional Requirements (review)
-
-Initial package scope is JTB and Gotime. Introduce other packages as needed.
-
-The navbar is the first UI increment and is complete for the agreed use, including desktop navigation, dropdowns and a reusable drawer. The drawer keeps its toggle and content together and owns its open state. Account controls remain deferred.
-
-Existing documentation, skills and guidelines are the foundation. Review, refine and migrate the relevant material as each feature is addressed, preserving the established documentation structure.
-
-## Non-Functional Requirements (review)
-
-Review these considerations against each feature's actual needs. Specific targets remain open.
+Non-functional checks. Review against each section's needs. Targets are open.
 
 - [ ] Agree responsive behaviour and mobile usability checks.
-- [ ] Agree relevant accessibility and keyboard interaction checks.
-- [ ] Identify performance expectations and appropriate checks.
+- [ ] Agree accessibility and keyboard interaction checks.
+- [ ] Identify performance expectations and checks.
 - [ ] Identify reliability, error handling and browser compatibility needs.
 
 ## Development Approach (review)
 
-The rebuild uses a fresh Laravel application in a separate directory and repository, with the existing site kept as a reference. Preserving the old repository history was not required.
+- Package scope is JTB and Gotime. Add other packages as needed.
+- Existing documentation, skills and guidelines are the foundation. Review,
+  refine and migrate them as each section is addressed, keeping the established
+  documentation structure.
+- Implementation drives package review. Review what exists before deciding what
+  to build. Reuse, refine and integrate it.
+- A section can be ready for the site while broader package gaps remain
+  tracked. Resolve blockers for the agreed site behaviour before moving on.
+  Package-wide completion is not a prerequisite.
 
-Implementation drives package review. Review existing implementations before deciding what needs to be built. Reuse, refine and integrate what already exists.
+### Section Cycle
 
-A feature can be ready for the current site while broader package gaps remain explicitly tracked. Resolve blockers for the agreed site behaviour before moving on; package-wide completion is not a prerequisite.
+Moved to the
+[Naykel development lifecycle](resources/views/docs/naykel-development-lifecycle.md).
+
+## Site Brief (review)
+
+What the site should have. Answer each question, then select the features
+required.
+
+- **Wanted:** the site should have it.
+- **Done:** built and checked on this site.
+- Track outstanding library reviews in the relevant package status board.
+
+### Navigation
+
+**What type of navigation should the site have?**
+
+**Answer:** Navbar.
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Branding / logo                         | ✅      | ✅    |
+| Main navigation links                   | ✅      | ✅    |
+| Dropdown menus                          | ✅      | ✅    |
+| Mega menu                               |        |      |
+| Login button                            | ✅      |      |
+| Registration link                       | ✅      |      |
+| Account menu                            | ✅      |      |
+| Cart button                             |        |      |
+| Search                                  |        |      |
+| Theme switch                            |        |      |
+| Burger menu button                      | ✅      | ✅    |
+| Drawer navigation                       | ✅      | ✅    |
+| Responsive layout and menu visibility   | ✅      | ✅    |
+| Active link highlighting                |        |      |
+| Sticky navbar                           |        |      |
+| Announcement / top bar                  |        |      |
+| Call-to-action button                   |        |      |
+| Breadcrumbs                             |        |      |
+| Sidebar navigation                      |        |      |
+| Skip to content link                    |        |      |
+| Back to top button                      |        |      |
+| Other:                                  |        |      |
+
+Notes:
+
+- Login, registration and account controls remain wanted for later work.
+- The local development navbar has no Sign In and always shows the burger.
+  These are deliberate local choices, not Gotime defaults.
+- Nathan is handling active styling.
+
+### Layouts and Page Types
+
+**Which page types and layouts does the site need?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Home page layout                        |        |      |
+| Standard content page                   |        |      |
+| Full-width / landing page               |        |      |
+| Sidebar layout                          |        |      |
+| Documentation layout                    |        |      |
+| Blog / article layout                   |        |      |
+| Listing / index page                    |        |      |
+| Detail / single item page               |        |      |
+| Account / dashboard layout              |        |      |
+| Admin layout                            |        |      |
+| Print styles                            |        |      |
+| Other:                                  |        |      |
+
+### Footer
+
+**What should the footer contain?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Footer navigation links                 |        |      |
+| Contact details                         |        |      |
+| Social media links                      |        |      |
+| Newsletter signup                       |        |      |
+| Copyright notice                        |        |      |
+| Legal links                             |        |      |
+| Logo / short description                |        |      |
+| Business hours / location               |        |      |
+| Other:                                  |        |      |
+
+### Home Page
+
+**What sections should the home page have?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Hero section                            |        |      |
+| Value proposition / intro               |        |      |
+| Services or features overview           |        |      |
+| Call to action                          |        |      |
+| Testimonials                            |        |      |
+| Client logos                            |        |      |
+| Featured work / portfolio               |        |      |
+| Latest posts                            |        |      |
+| Statistics / key numbers                |        |      |
+| FAQ                                     |        |      |
+| Contact prompt                          |        |      |
+| Other:                                  |        |      |
+
+### Content
+
+**What kinds of content will the site publish?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| About page                              |        |      |
+| Services pages                          |        |      |
+| Products pages                          |        |      |
+| Portfolio / case studies                |        |      |
+| Team / people                           |        |      |
+| Testimonials page                       |        |      |
+| FAQ page                                |        |      |
+| Pricing page                            |        |      |
+| Markdown-driven pages                   |        |      |
+| Table of contents                       |        |      |
+| Code blocks and demos                   |        |      |
+| Content containers (notes, warnings)    |        |      |
+| Other:                                  |        |      |
+
+### Documentation
+
+**Does the site need documentation, and how is it navigated?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Package documentation                   |        |      |
+| Docs sidebar navigation                 |        |      |
+| On-page table of contents               |        |      |
+| Previous / next page links              |        |      |
+| Version selector                        |        |      |
+| Docs search                             |        |      |
+| Edit on GitHub link                     |        |      |
+| Copy code button                        |        |      |
+| Other:                                  |        |      |
+
+### Blog / News
+
+**Does the site need a blog or news section?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Post listing                            |        |      |
+| Single post page                        |        |      |
+| Categories                              |        |      |
+| Tags                                    |        |      |
+| Author details                          |        |      |
+| Published / updated dates               |        |      |
+| Reading time                            |        |      |
+| Related posts                           |        |      |
+| Pagination                              |        |      |
+| RSS feed                                |        |      |
+| Comments                                |        |      |
+| Social sharing                          |        |      |
+| Other:                                  |        |      |
+
+### Forms and Contact
+
+**How do visitors get in touch?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Contact form                            |        |      |
+| Enquiry / quote form                    |        |      |
+| Booking / appointment form              |        |      |
+| Newsletter signup form                  |        |      |
+| File uploads                            |        |      |
+| Spam protection                         |        |      |
+| Form submission emails                  |        |      |
+| Confirmation / thank-you page           |        |      |
+| Map / location                          |        |      |
+| Click-to-call / email links             |        |      |
+| Other:                                  |        |      |
+
+### Accounts and Authentication
+
+**Do visitors need accounts?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Registration                            |        |      |
+| Login                                   |        |      |
+| Logout                                  |        |      |
+| Password reset                          |        |      |
+| Email verification                      |        |      |
+| Remember me                             |        |      |
+| Social login                            |        |      |
+| Two-factor authentication               |        |      |
+| Roles and permissions                   |        |      |
+| Other:                                  |        |      |
+
+### Interface Components
+
+**Which shared UI components are needed?**
+
+**Answer:**
+
+| Feature                                 | Wanted | Done |
+| --------------------------------------- | ------ | ---- |
+| Buttons                                 |        |      |
+| Cards                                   |        |      |
+| Modals                                  |        |      |
+| Drawers                                 |        |      |
+| Tabs                                    |        |      |
+| Accordions                              |        |      |
+| Alerts / notices                        |        |      |
+| Toast notifications                     |        |      |
+| Tooltips                                |        |      |
+| Badges                                  |        |      |
+| Tables                                  |        |      |
+| Pagination                              |        |      |
+| Loading states                          |        |      |
+| Empty states                            |        |      |
+| Other:                                  |        |      |
+
+## Build Progress (review)
 
 ### Application and Package Setup
 
-- [x] Establish the fresh Laravel application. Laravel 13.38.0 and Boost 2.10.3 are installed.
+- [x] Establish a fresh Laravel application (Laravel 13.38.0, Boost 2.10.3) in a
+  separate directory and repository. The old site is kept as a reference. Its
+  repository history is not preserved.
 - [x] Create the project tracking documents.
-- [x] Add shared guidelines and skills under `.ai/` and configure them through Boost.
+- [x] Add shared guidelines and skills under `.ai/` and configure them through
+  Boost.
 - [x] Install Gotime from the local development package and JTB 0.32.0.
-- [x] Use Gotime and JTB together in the completed navbar/drawer increment.
+- [x] Use Gotime and JTB together in the navbar and drawer section.
 
-The installed baseline is complete. A repeatable clean-install and guidance
-refresh procedure has not been fully verified. That documentation work is
-deferred until setup is revisited; it does not block the next website section.
-Installation alone does not establish that the package installation guides have
-been fully reviewed.
+Not yet done:
 
-### Navbar Checklist
+- A repeatable clean-install and guidance refresh procedure is not verified.
+  Deferred until setup is revisited. It does not block the next section.
+- Installing the packages does not mean their installation guides have been
+  reviewed.
 
-The navbar/drawer increment is closed for the agreed site use. Account controls
-and active styling are separate outstanding work.
+### Navbar and Drawer
 
 - [x] Integrate the basic navbar, logo/favicon, main links and desktop dropdown.
 - [x] Use JTB's documented burger styling and a self-contained Gotime drawer.
-- [x] Verify responsive behaviour and drawer opening, closing and keyboard focus.
+- [x] Verify responsive behaviour and drawer opening, closing and keyboard
+  focus.
 - [x] Review the component architecture, nav configuration, nav component,
-    design guide, drawer documentation and Alpine support article.
-- [x] Provide the reusable navbar in Gotime and retain the application's local
-    override for site-specific development.
-- [x] Keep logo instances independent with unique SVG IDs and regression coverage.
+  design guide, drawer documentation and Alpine support article.
+- [x] Provide the reusable navbar in Gotime and keep the application's local
+  override for site-specific development.
+- [x] Keep logo instances independent with unique SVG IDs and regression
+  coverage.
 - [ ] Resume login, registration and account controls when Nathan requests them.
 
-The local navbar intentionally omits Sign In and shows the burger at every
-screen size. Do not transfer these development choices to Gotime. Nathan owns
-the active-styling changes. Broader package coverage remains in the package
-status files; closing this site increment does not complete every package review.
+### Next Section
 
-### Feature Review Checklist (review)
-
-Reuse this cycle for later features. The navbar checklist applies it to the first UI feature.
-
-- [ ] Define the feature's required behaviour and acceptance criteria.
-- [ ] Check the relevant existing styles, components, documentation and package status entries.
-- [ ] Implement, integrate and test what the site needs.
-- [ ] Review and migrate the applicable documentation alongside implementation.
-- [ ] Confirm site readiness and record remaining package gaps in the existing status systems.
-
-### Provisional Website Coverage (review)
-
-Review these work areas as the site develops. They are coverage prompts, not approved features or a fixed build order after the navbar.
-
-- [ ] Site layout and navigation. Identify the remaining structure and components needed for the documentation site.
-- [ ] Documentation migration. Identify relevant existing material and migrate it incrementally into the established structure.
-- [ ] Documentation access. Check how readers reach and navigate the migrated content, and identify any missing behaviour.
-- [ ] Site verification. Check the integrated experience, links, content rendering and agreed quality requirements.
-- [ ] Release and maintenance. Agree first-release readiness, deployment checks and how ongoing package and documentation changes will be maintained.
-
-## Acceptance Criteria (review)
-
-Specific feature criteria and release criteria remain to be agreed. Proposed readiness checks:
-
-- [ ] The feature's agreed behaviour works on the site and passes the relevant checks.
-- [ ] Applicable documentation reflects the verified implementation.
-- [ ] Remaining gaps are recorded, with site blockers resolved and broader package work clearly distinguishable.
-- [ ] Relevant package coverage has been confirmed before its status is updated.
-
-## Out of Scope / Deferred Work (review)
-
-Business promotion is deferred beyond the initial documentation release. Additional packages enter scope only as needed.
-
-Record further deliberate exclusions as they are agreed. This checklist does not require every package capability or possible website use case to be completed.
-
-## Tracking (review)
-
-- **Project plan:** overall deliverables and build checklist.
-- **Design brief:** selected website features; ticks mean wanted, not completed.
-- **Website status:** features integrated and checked on this site.
-- **Current task:** active work.
-- **Project context:** durable decisions and important parked matters.
-- **Todo:** future reminders, never an automatic work queue.
-- **Package status boards:** implementation and documentation coverage, using each board's existing statuses.
-
-Use the original [JTB status board](C:/Users/natha/sites/nk_jtb/docs/jtb-status.md) and [Gotime status board](C:/Users/natha/sites/naykel/resources/views/docs/gotime/gotime-status.md). Keep package coverage there rather than duplicating it in this plan.
-
-Do not add or remove entries in the current task, project context or todo files without approval.
+Not yet selected.
 
 ## Open Questions (review)
 
-Resolve decisions one question at a time as the work reaches them.
+Resolve one at a time as the work reaches it.
 
-- Remaining account controls and any later navbar requirements.
-- Remaining site scope and priorities after the navbar.
+- Remaining site parts and priorities after the navbar.
 - Package versions and update requirements.
-- Measurable quality targets and first-release acceptance criteria.
+- Measurable quality targets and release acceptance criteria.
 - Timeline and release arrangements.
+
+## Tracking
+
+| Document              | Holds                                                  |
+| --------------------- | ------------------------------------------------------ |
+| Project plan          | Goal, requirements, approach, site brief and progress  |
+| Website status        | Features integrated and checked on this site           |
+| Current task          | Active work                                            |
+| Project context       | Durable decisions and important parked matters         |
+| Todo                  | Future reminders, never an automatic work queue        |
+| Package status boards | Package implementation and documentation coverage      |
+
+- Package status boards: [JTB](C:/Users/natha/sites/nk_jtb/docs/jtb-status.md)
+  and [Gotime](resources/views/docs/gotime/gotime-status.md). Use each board's
+  existing statuses and keep package coverage there, not in this plan.
+- Do not add or remove entries in the current task, project context or todo
+  files without approval.

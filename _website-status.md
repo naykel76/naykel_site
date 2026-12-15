@@ -1,7 +1,7 @@
 # Website Status (review)
 
 Tracks integration and checks for the features selected in the
-[design brief](_design-brief.md). Package reviews remain in their own status files.
+[project plan](_project-plan.md). Package reviews remain in their own status files.
 
 ## Status Key (review)
 
