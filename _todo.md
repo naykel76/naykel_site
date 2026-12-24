@@ -5,3 +5,5 @@
 - [ ] Check components support local view overrides with package fallbacks where appropriate.
 - [ ] Investigate dynamic menu ordering before changing its original design.
 - [ ] Document installing and configuring Torchlight.
+- [ ] Document storage setup.
+- [ ] Update [Creating a Naykel application](resources/views/docs/creating-a-naykel-application.md) with storage and Torchlight guide links when available.

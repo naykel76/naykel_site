@@ -76,8 +76,8 @@ to supply configuration while the application bundle loads the scripts:
 This prevents Livewire from automatically injecting its scripts while still
 providing the necessary configuration.
 
-## Configure Remaining Services
+## Routes
 
-- register RouteBuilder routes in your app routes/bootstrap flow
-- configure storage in [Storage](storage.md)
-- configure Torchlight on this page
+The installed `routes/web.php` builds routes from
+`resources/navs/nav-main.json`. See
+[Route Builder](core-concepts/route-builder.md) to add pages.

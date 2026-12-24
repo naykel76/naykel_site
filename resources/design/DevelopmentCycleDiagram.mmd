@@ -1,0 +1,9 @@
+flowchart LR
+    Template[Fill in the template] --> Goal[Write the goal]
+    Goal --> UseCases{Feature?}
+    UseCases -- Yes --> Identify[Identify the use cases]
+    UseCases -- No --> Tasks[Write the tasks]
+    Identify --> Tasks
+    Tasks --> Build[Build, ticking off tasks]
+    Build --> Review[Review and update docs]
+    Identify -. each use case runs the same cycle .-> Template

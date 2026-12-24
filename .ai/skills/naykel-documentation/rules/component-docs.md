@@ -6,14 +6,14 @@ Extends the [shared component rules](../../nk-documentation-best-practices/rules
 
 Use this order as a starting point, including only sections the component needs:
 
-1. **Introduction (optional)** — context, prerequisites and supporting references needed before the first example.
+1. **Introduction (rare)** — substantial context needed before the first example. A single prerequisite goes in Basic Usage, not here.
 2. **Basic Usage** — what to add and what happens, using working defaults.
 3. **Customising** — common options before the full API; introduce one change per example.
 4. **Properties** — types, defaults and concise descriptions.
-5. **How It Works** — the component's data flow and responsibilities.
+5. **How It Works** — the component's data flow and responsibilities. Only when
+   there is data flow to explain. Omit it for layouts and layout partials.
 6. **Building a Custom Layout (optional)** — explain extension points when the
    component's complexity warrants it; link to a walkthrough if one is needed.
-7. **Important Limits** — constraints that affect correct use.
 
 Explain actions in plain language before introducing implementation terms.
 Link to shared architecture and configuration references instead of repeating them.
@@ -41,3 +41,13 @@ Simple components do not need a custom-layout section or a separate guide.
 - In guides, explain what view to create, how to select it and the expected
   result. Treat example filenames as illustrations, not required conventions.
 - Indent code blocks under their numbered list items so numbering continues.
+
+## Layouts, Partials and Components
+
+Use these terms and document each kind in its own nav group.
+
+- A **layout** is the whole page shell. Document it under Layouts.
+- A **partial** is a piece a layout includes once, such as the navbar, head,
+  main or footer. Document it under Layouts, not Components.
+- A **component** is a piece you place yourself with a tag. Document it under
+  Components.

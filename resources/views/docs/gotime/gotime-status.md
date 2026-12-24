@@ -18,11 +18,10 @@ component has not been implemented.
 
 | Component or composition | Status |
 | ------------------------ | ------ |
-| Navbar                   |        |
+| Navbar                   | ✅     |
 | Menu                     | review |
 | Dropdown menu            | review |
 | Collapsible menu         |        |
-| Sidebar                  |        |
 | Drawer                   | ✅     |
 | RouteBuilder             | ✅     |
 
@@ -49,6 +48,8 @@ Tracks each Gotime doc in this application. A doc is confirmed when all its
 | [Nav JSON configuration](core-concepts/nav-json-configuration.md) | ✅     | Properties, nesting and import behaviour confirmed against NavDTO, NavItemDTO, RouteDTO, RouteBuilder and the nav templates. |
 | [Nav design guide](guides/nav-design-guide.md) | ✅ | Custom layout walkthrough, child menus, dropdown navbar composition, icons and permissions confirmed. |
 | [RouteBuilder](core-concepts/route-builder.md) | ✅ | Confirmed against RouteBuilder, RouteDTO and the current layouts. Defaults, custom views, layouts, Markdown and route exclusions reviewed and approved. |
+| [Overriding](core-concepts/overriding.md) | ✅ | Introduction and layout partial overrides confirmed. |
+| [Navbar](layouts/navbar.md) | ✅ | Introduction, Basic Usage, and logo and favicon customisation confirmed. |
 | [Markdown](components/markdown.md) | review | Migrated from the old site; file sources, layouts and rendering await review. |
 | [Nav from JSON](guides/nav-from-json.md) | ✅ | JSON navigation, route registration, menu rendering, nested menus and imports reviewed and accepted. |
 | [Markdown and code rendering](markdown-and-content/markdown-and-code-rendering.md) | review | Migrated from the old site; code modes and examples await review. |

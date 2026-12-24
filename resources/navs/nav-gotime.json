@@ -21,6 +21,10 @@
             {
                 "name": "RouteBuilder",
                 "route_name": "docs.gotime.core-concepts.route-builder"
+            },
+            {
+                "name": "Overriding",
+                "route_name": "docs.gotime.core-concepts.overriding"
             }
         ]
     },
@@ -37,6 +41,14 @@
             {
                 "name": "Markdown (wip)",
                 "route_name": "docs.gotime.components.markdown"
+            }
+        ]
+    },
+    "Layouts": {
+        "links": [
+            {
+                "name": "Navbar",
+                "route_name": "docs.gotime.layouts.navbar"
             }
         ]
     },
