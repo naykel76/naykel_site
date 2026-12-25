@@ -1,5 +1,32 @@
 <x-layouts.app :title="$title ?? null">
 
+    <table>
+    <thead>
+        <tr>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Acoustic Guitar</td>
+            <td>Instruments</td>
+            <td>$799</td>
+        </tr>
+        <tr>
+            <td>Studio Headphones</td>
+            <td>Audio Gear</td>
+            <td>$249</td>
+        </tr>
+        <tr>
+            <td>MIDI Keyboard</td>
+            <td>Controllers</td>
+            <td>$189</td>
+        </tr>
+    </tbody>
+</table>
+
     <h1>{{ $title }}</h1>
         <svg class="wh-1.5" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
                     <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />

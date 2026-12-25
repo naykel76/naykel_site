@@ -27,17 +27,13 @@
                 ]
             },
             {
+                "name": "Naykel",
+                "import": "nav-naykel"
+            },
+            {
                 "name": "Documentation",
                 "exclude_route": true,
                 "children": [
-                    {
-                        "name": "Creating a Naykel application",
-                        "route_name": "docs.creating-a-naykel-application"
-                    },
-                    {
-                        "name": "Naykel development lifecycle",
-                        "route_name": "docs.naykel-development-lifecycle"
-                    },
                     {
                         "name": "Alpine",
                         "route_name": "support.alpine.things-that-open-and-close",

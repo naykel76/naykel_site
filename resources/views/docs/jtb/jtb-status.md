@@ -42,9 +42,10 @@
 | Navbar        | ✅      | ✅         | ✅         |
 | Sidebar       |        |           |           |
 | Drawer        |        | ✅         |           |
-| Drawer Toggle |        |           |           |
+| Toggles       | ✅      | ✅         | n/a       |
 | Menu          | ✅      | ✅         | review    |
 | Dropdown      | ✅      | ✅         | ✅         |
 | Button        |        |           |           |
 | Box           |        |           |           |
 | Accordion     |        |           |           |
+| Table         | ✅      |           | ✅         |

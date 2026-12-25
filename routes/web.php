@@ -15,6 +15,7 @@ Route::get('/', function () {
 })->name('home');
 
 (new RouteBuilder('nav-main'))->create();
+(new RouteBuilder('nav-naykel', 'components.layouts.docs'))->create();
 (new RouteBuilder('nav-gotime', 'components.layouts.docs'))->create();
 (new RouteBuilder('nav-jtb', 'components.layouts.docs'))->create();
 (new RouteBuilder('nav-laravel', 'components.layouts.docs'))->create();

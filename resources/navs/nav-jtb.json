@@ -28,6 +28,14 @@
             {
                 "name": "Navbar",
                 "route_name": "docs.jtb.components.navbar"
+            },
+            {
+                "name": "Table",
+                "route_name": "docs.jtb.components.table"
+            },
+            {
+                "name": "Toggles",
+                "route_name": "docs.jtb.components.toggles"
             }
         ]
     },
