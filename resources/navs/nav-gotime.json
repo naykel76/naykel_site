@@ -55,12 +55,28 @@
     "Guides": {
         "links": [
             {
+                "name": "Filtering Guide (wip)",
+                "route_name": "docs.gotime.guides.filtering"
+            },
+            {
+                "name": "Filtering Patterns (wip)",
+                "route_name": "docs.gotime.guides.filtering-patterns"
+            },
+            {
                 "name": "Nav Design Guide",
                 "route_name": "docs.gotime.guides.nav-design-guide"
             },
             {
                 "name": "Nav from JSON",
                 "route_name": "docs.gotime.guides.nav-from-json"
+            }
+        ]
+    },
+    "Traits": {
+        "links": [
+            {
+                "name": "Filterable (wip)",
+                "route_name": "docs.gotime.traits.filterable"
             }
         ]
     },

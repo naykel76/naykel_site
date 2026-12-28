@@ -1,14 +1,33 @@
-# Naykel Project Plan (review)
+# Naykel Project Plan
 
 ## Project Goal
 
-- Rebuild the website one section at a time.
-- Use each section to review, refine and validate the packages that support it.
-- Use Naykel to regain control of unfinished work and bring its supporting
-  packages up to date and into alignment through real use.
-- Develop and test a reusable website discovery, design and build process. It
-  should support client discussions, recording answers and returning to
-  unfinished work. Client use comes later.
+Rebuild the Naykel website and use the rebuild to review, improve and document how I run Naykel. Bring the policies, procedures, workflows, templates and libraries I rely on up to date and together in one system.
+
+## Features
+
+What the site needs and why.
+
+- Development lifecycle documentation and templates. Show what to do next
+  when planning and building a project.
+- Development skills and guidelines. Help people follow Naykel's conventions
+  consistently as they do the work.
+- Gotime documentation. Show how to use Gotime when building.
+- JTB documentation. Show how to use JTB when styling and laying out pages.
+
+## Development Approach
+
+The rebuild currently uses Gotime and JTB. Add other packages as needed.
+
+- Start each section with the packages, documentation, skills and guidelines
+  already in use. Review and improve them as the work calls for it.
+- Fix package issues that block the section. Track broader package work on the
+  relevant package status board and move on when the section is ready.
+
+Follow the [development lifecycle](/design/01-naykel-development-lifecycle)
+for the steps to plan, build and review each section.
+
+<!-- this is not to be deleted but it does need to be refined and tidied up. do no delete -->
 
 ## Requirements (review)
 
@@ -18,23 +37,6 @@ Non-functional checks. Review against each section's needs. Targets are open.
 - [ ] Agree accessibility and keyboard interaction checks.
 - [ ] Identify performance expectations and checks.
 - [ ] Identify reliability, error handling and browser compatibility needs.
-
-## Development Approach (review)
-
-- Package scope is JTB and Gotime. Add other packages as needed.
-- Existing documentation, skills and guidelines are the foundation. Review,
-  refine and migrate them as each section is addressed, keeping the established
-  documentation structure.
-- Implementation drives package review. Review what exists before deciding what
-  to build. Reuse, refine and integrate it.
-- A section can be ready for the site while broader package gaps remain
-  tracked. Resolve blockers for the agreed site behaviour before moving on.
-  Package-wide completion is not a prerequisite.
-
-### Section Cycle
-
-Moved to the
-[Naykel development lifecycle](resources/views/docs/naykel-development-lifecycle.md).
 
 ## Site Brief (review)
 
@@ -327,7 +329,7 @@ Resolve one at a time as the work reaches it.
 | Package status boards | Package implementation and documentation coverage      |
 
 - Package status boards: [JTB](C:/Users/natha/sites/nk_jtb/docs/jtb-status.md)
-  and [Gotime](resources/views/docs/gotime/gotime-status.md). Use each board's
+  and [Gotime](../docs/gotime/gotime-status.md). Use each board's
   existing statuses and keep package coverage there, not in this plan.
 - Do not add or remove entries in the current task, project context or todo
   files without approval.

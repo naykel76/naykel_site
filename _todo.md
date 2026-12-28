@@ -6,4 +6,7 @@
 - [ ] Investigate dynamic menu ordering before changing its original design.
 - [ ] Document installing and configuring Torchlight.
 - [ ] Document storage setup.
-- [ ] Update [Creating a Naykel application](resources/views/docs/creating-a-naykel-application.md) with storage and Torchlight guide links when available.
+- [ ] Update [Creating a Naykel application](resources/views/design/03-creating-a-naykel-application.md) with storage and Torchlight guide links when available.
+
+- [ ] Set up the admin template and publish with stubs. This is currently a
+  manual process. Make sure to include this in the work flow and docs.

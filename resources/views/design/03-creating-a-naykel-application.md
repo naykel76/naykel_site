@@ -59,7 +59,7 @@
     Adjust the path to the local package. This development constraint is not
     required when using published releases. Add other packages only as needed.
 
-- [x] Follow [Gotime installation](gotime/installation.md) to install the Composer
+- [x] Follow [Gotime installation](../docs/gotime/installation.md) to install the Composer
   dependency, run `gotime:install`, install frontend dependencies and build assets.
 
     The installer adds JTB to `package.json`; `npm install` installs it. A separate

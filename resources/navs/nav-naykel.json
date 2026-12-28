@@ -2,28 +2,36 @@
     "Guides": {
         "links": [
             {
-                "name": "Creating a Naykel application",
-                "route_name": "docs.creating-a-naykel-application"
+                "name": "Naykel development lifecycle",
+                "route_name": "design.01-naykel-development-lifecycle"
             },
             {
-                "name": "Naykel development lifecycle",
-                "route_name": "docs.naykel-development-lifecycle"
+                "name": "Project plan",
+                "route_name": "design.02-project-plan"
+            },
+            {
+                "name": "Creating a Naykel application",
+                "route_name": "design.03-creating-a-naykel-application"
+            },
+            {
+                "name": "Workflows and prompts",
+                "route_name": "design.04-workflows-and-prompts"
             }
         ]
     },
     "Templates": {
         "links": [
             {
-                "name": "Livewire index template (wip)",
-                "route_name": "docs.templates.livewire-index-template"
+                "name": "Livewire index template (review)",
+                "route_name": "design.templates.livewire-index-template"
             },
             {
                 "name": "Database schema template",
-                "route_name": "docs.templates.database-schema-template"
+                "route_name": "design.templates.database-schema-template"
             },
             {
                 "name": "Feature plan template",
-                "route_name": "docs.templates.feature-plan-template"
+                "route_name": "design.templates.feature-plan-template"
             }
         ]
     }

@@ -16,10 +16,10 @@ something I specified.
 
 ### Table features
 
-- [ ] Sort
+- [x] Sort
     - Sortable columns: [name, code, is_active]
     - Default sort: [code]
-- [ ] Search
+- [x] Search
     - Searchable fields: [name, code]
 <!-- FILTERS NEED WORK AND CONSIDER THE ADVANCED FILTERING OPTIONS -->
 - [ ] Filter
