@@ -38,6 +38,8 @@
 - Prefer model/helper methods such as `formatDate('published_at')` or
   convenience methods like `publishedAt()` over inline `->format(...)` calls in
   Blade and other callers.
+- Store money in cents and cast it with Gotime's `MoneyCast`, so code reads and
+  writes dollars.
 
 === .ai/z-naykel-livewire rules ===
 

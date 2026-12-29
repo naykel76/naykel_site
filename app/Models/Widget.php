@@ -6,10 +6,12 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Naykel\Gotime\Casts\MoneyCast;
+use Naykel\Gotime\Traits\HasFormattedDates;
 
 class Widget extends Model
 {
-    use HasFactory;
+    use HasFactory, HasFormattedDates;
 
     /**
      * A list of widget departments for categorisation. This is for demo
@@ -39,7 +41,7 @@ class Widget extends Model
     protected $casts = [
         'is_active' => 'boolean',
         'position' => 'integer',
-        'price' => 'integer',
+        'price' => MoneyCast::class,
         'extra_data' => 'array',
         'started_at' => 'datetime',
         'ended_at' => 'datetime',

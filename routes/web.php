@@ -30,3 +30,7 @@ Route::get('/', function () {
 */
 
 // (new RouteBuilder('nav-admin'))->create();
+
+Route::prefix('admin/widgets')->name('admin.widgets')->group(function () {
+    Route::livewire('/', 'admin::widget.index')->name('.index');
+});

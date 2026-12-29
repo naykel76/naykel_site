@@ -49,14 +49,12 @@ The steps for each job, with the prompts to use.
 
 ## Livewire index (review)
 
-1. Copy the whole block, fill it in and give it to AI.
+1. Copy the whole block, fill it in and give it to AI. Filled-in copies live in
+   `resources/views/design/prompts/`. When this wording changes, change them too.
 
     ```markdown +code
-    Create a Livewire index for [resource].
-
-    Invoke the `nk-livewire-best-practices` skill and follow its resource config and
-    index component rules. Build only what is listed below. Leave out anything I
-    haven't listed. Ask only when a missing detail blocks something I listed.
+    Use the `nk-livewire-best-practices` skill to create a Livewire index for
+    [resource].
 
     // Delete any optional line you do not need.
 
@@ -79,7 +77,14 @@ The steps for each job, with the prompts to use.
 
     **Filtering**
 
-    <!-- not done -->
+    <!-- not done, do not build this section yet -->
     'filterableFields' => [fields users can filter by],
-    'buttons' => [create, edit, delete], // page form or modal
+
+    **Adding, editing and deleting**
+
+    <!-- not done, do not build this section yet -->
+    'buttons' => [create, edit, delete], // optional, list only
+    'formType' => [form or form-modal], // needed for create or edit
+    'fields' => [fields on the form], // needed for create or edit
+    'validation' => [field => rules], // optional, no validation
     ```

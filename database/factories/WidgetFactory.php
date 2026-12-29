@@ -30,7 +30,7 @@ class WidgetFactory extends Factory
             'department' => $department,
             'status' => fake()->optional(0.8)->randomElement(array_keys(Widget::STATUS)),
             'is_active' => fake()->boolean(),
-            'price' => fake()->optional(0.8)->numberBetween(500, 100000),
+            'price' => fake()->optional(0.8)->randomFloat(2, 5, 1000),
             'published_at' => fake()->optional(0.8)->dateTimeBetween($createdAt),
             'created_at' => $createdAt,
         ];

@@ -16,6 +16,23 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+
+
+        Widget::factory()->create([
+            'name' => 'Widget One',
+            'code' => 'WID001',
+            'price' => 49.90,
+            'created_at' => now(),
+        ]);
+
+        Widget::factory()->create([
+            'name' => 'Widget Two',
+            'code' => 'WID002',
+            'price' => null,
+            'created_at' => now(),
+        ]);
+
+
         User::factory(10)->create();
         Widget::factory(10)->create();
 
