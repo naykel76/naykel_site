@@ -24,6 +24,13 @@ columns the index shows.
 
 - [ ] First requirement.
 
+## Known problems
+
+Optional. List things already broken that this feature depends on, and give each
+one a task.
+
+- First problem.
+
 ## Tasks
 
 List the concrete work you need to track. A task may support a use case or
