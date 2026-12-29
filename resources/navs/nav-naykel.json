@@ -22,14 +22,6 @@
     "Templates": {
         "links": [
             {
-                "name": "Livewire index template (review)",
-                "route_name": "design.templates.livewire-index-template"
-            },
-            {
-                "name": "Database schema template",
-                "route_name": "design.templates.database-schema-template"
-            },
-            {
                 "name": "Feature plan template",
                 "route_name": "design.templates.feature-plan-template"
             }

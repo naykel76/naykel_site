@@ -43,6 +43,11 @@
                         "name": "Laravel",
                         "route_name": "support.laravel.mail",
                         "exclude_route": true
+                    },
+                    {
+                        "name": "Livewire",
+                        "route_name": "support.livewire.quick-reference",
+                        "exclude_route": true
                     }
                 ]
             }

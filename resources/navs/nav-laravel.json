@@ -4,6 +4,10 @@
             {
                 "name": "Mail",
                 "route_name": "support.laravel.mail"
+            },
+            {
+                "name": "Routing and Redirects",
+                "route_name": "support.laravel.routing"
             }
         ]
     }

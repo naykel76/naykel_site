@@ -1,0 +1,14 @@
+{
+    "Livewire": {
+        "links": [
+            {
+                "name": "Quick Reference (wip)",
+                "route_name": "support.livewire.quick-reference"
+            },
+            {
+                "name": "Components",
+                "route_name": "support.livewire.components"
+            }
+        ]
+    }
+}
