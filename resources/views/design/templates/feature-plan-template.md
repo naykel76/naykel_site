@@ -17,7 +17,7 @@ For example:
 - An admin can edit a widget.
 - An admin can delete a widget.
 
-## What it must do
+## Functional requirements
 
 Record specific rules or details the use cases leave open, such as which
 columns the index shows.

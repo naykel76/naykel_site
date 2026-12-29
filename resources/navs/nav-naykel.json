@@ -6,8 +6,8 @@
                 "route_name": "design.01-naykel-development-lifecycle"
             },
             {
-                "name": "Project plan",
-                "route_name": "design.02-project-plan"
+                "name": "Naykel project plan",
+                "route_name": "design.02-naykel-project-plan"
             },
             {
                 "name": "Creating a Naykel application",
@@ -16,6 +16,10 @@
             {
                 "name": "Workflows and prompts",
                 "route_name": "design.04-workflows-and-prompts"
+            },
+            {
+                "name": "Feature plan: Livewire index",
+                "route_name": "design.feature-plan-livewire-index"
             }
         ]
     },

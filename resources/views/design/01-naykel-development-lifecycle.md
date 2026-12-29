@@ -10,7 +10,7 @@ smaller cycle comes back to the main one. Start at whichever part the work needs
 ## Documents
 
 - **Plans**
-  - [Project plan](/design/02-project-plan)
+  - [Naykel project plan](/design/02-naykel-project-plan)
   - [Feature plan](/design/templates/feature-plan-template)
 - **How to**
   - [Creating a Naykel application](/design/03-creating-a-naykel-application)
@@ -26,7 +26,7 @@ smaller cycle comes back to the main one. Start at whichever part the work needs
 
 ## Planning the project (review)
 
-Complete the [project plan](/design/02-project-plan).
+Complete the [project plan](/design/02-naykel-project-plan).
 
 - [x] **Goal.** What you're building and why.
 - [ ] **Features.** What it needs. See [Planning a feature](#planning-a-feature-review).
@@ -37,7 +37,7 @@ Complete a [feature plan](/design/templates/feature-plan-template).
 
 - [ ] **Goal.** What the feature is for.
 - [ ] **Use cases.** What someone can do with it.
-- [ ] **What it must do.** The rules the use cases don't cover.
+- [ ] **Functional requirements.** The rules the use cases don't cover.
 - [ ] **Tasks.** The work to build it.
 
 ## Build the feature (review)

@@ -55,31 +55,31 @@ The steps for each job, with the prompts to use.
     Create a Livewire index for [resource].
 
     Invoke the `nk-livewire-best-practices` skill and follow its resource config and
-    index component rules. Build only the display columns and features I specify
-    below. Ask only when a missing detail blocks something I specified.
+    index component rules. Build only what is listed below. Leave out anything I
+    haven't listed. Ask only when a missing detail blocks something I listed.
 
-    ## Admin
+    // Delete any optional line you do not need.
 
-    ### Display columns
+    **Configuration**
 
-    - [columns to display]
+    'columns' => [columns to show],
+    'perPage' => 16, // optional, default 16
 
-    ### Table features
+    **Sorting**
 
-    - [ ] Sort
-        - Sortable columns: [columns users can sort by]
-        - Default sort: [column]
-    - [ ] Search
-        - Searchable fields: [fields users can search]
-    - [ ] Filter
-        - Filterable columns: [columns users can filter by]
+    'sortableColumns' => [columns users can sort by], // optional, no clickable headings
+    'sortColumn' => [default sort column], // optional, no default sort
+    'sortDirection' => [asc or desc], // optional, ascending
 
-    ### Row actions
+    **Searching**
 
-    - [ ] Edit (page form or modal)
-    - [ ] Delete
+    'searchableFields' => [fields users can search], // optional, no search box
 
-    ### Index actions
 
-    - [ ] Add (page form or modal)
+
+    **Filtering**
+
+    <!-- not done -->
+    'filterableFields' => [fields users can filter by],
+    'buttons' => [create, edit, delete], // page form or modal
     ```

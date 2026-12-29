@@ -10,6 +10,10 @@ The end result is a complete set of docs I follow when building, so I never have
 to stop and work out what's next. Later, they become checklist templates I can
 hand to clients.
 
+## Picking up from here
+
+Developing the Naykel project plan.
+
 ## Features
 
 1. Development lifecycle guide

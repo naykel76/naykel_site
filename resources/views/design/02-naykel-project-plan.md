@@ -2,7 +2,9 @@
 
 ## Project Goal
 
-Rebuild the Naykel website and use the rebuild to review, improve and document how I run Naykel. Bring the policies, procedures, workflows, templates and libraries I rely on up to date and together in one system.
+Rebuild the Naykel website and use the rebuild to review, improve and document
+how I run Naykel. Bring the policies, procedures, workflows, templates and
+libraries I rely on up to date and together in one system.
 
 ## Features
 
