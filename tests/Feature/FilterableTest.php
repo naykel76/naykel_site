@@ -59,11 +59,11 @@ it('ignores columns that are not listed', function () {
     expect($index->sql())->toContain('"status"')->not->toContain('"email"');
 });
 
-it('filters any column when none are listed', function () {
+it('filters nothing when no columns are listed', function () {
     $index = filterableIndex();
     $index->filters = ['email' => 'a@b.test'];
 
-    expect($index->sql())->toContain('"email"');
+    expect($index->sql())->not->toContain('"email"');
 });
 
 it('limits date ranges to created_at and listed columns', function (string $column, bool $applied) {

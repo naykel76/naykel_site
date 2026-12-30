@@ -55,6 +55,9 @@
 
 ## Core rules
 
+- The resource config (`config/resources.php`) is optional. Every Gotime
+  property and method must work without it, and code and docs must not assume
+  it exists.
 - Generate components with `php artisan make:livewire`.
 - If `config/livewire.php` does not exist, publish it first with
   `php artisan livewire:publish --config --no-interaction` before proceeding,

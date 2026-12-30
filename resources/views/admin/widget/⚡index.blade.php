@@ -31,6 +31,18 @@ new class extends BaseIndex
 
     <x-gt-search-input />
 
+    {{-- Each click replaces the previous status filter --}}
+    @foreach (\App\Models\Widget::STATUS as $key => $name)
+        <x-gt-button wire:click="setFilter('status', '{{ $key }}')" text="{{ $name }}"
+            @class([
+                'sm',
+                'dark' => $this->isActiveFilter('status', $key),
+                'light' => !$this->isActiveFilter('status', $key),
+            ]) />
+    @endforeach
+
+    <x-gt-button wire:click="clearAllFilters" text="Clear" class="sm primary" />
+
     <x-gt-table>
         <x-slot:thead>
             <tr>

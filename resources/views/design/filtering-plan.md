@@ -5,6 +5,9 @@
 Let users narrow a list of records to the ones they want. This is the filtering
 part of the [Livewire index](/design/feature-plan-livewire-index) feature.
 
+Search finds records containing some text. A filter shows only records with a
+chosen value. Used together, a record must match both.
+
 ## Filter types
 
 | Type              | Example                   | Exists now? | Need it? |
@@ -52,3 +55,5 @@ Work through one at a time and prove each in Wiggity.
 - [ ] Write feature tests for the use cases and functional requirements.
 - [ ] Update the Livewire index prompt as each part is proven.
 - [ ] Merge the three filtering docs into one, and fix the price range example.
+- [ ] Demonstrate the same filter in different ways, with different buttons and
+      views.

@@ -55,12 +55,12 @@
     "Guides": {
         "links": [
             {
-                "name": "Filtering Guide (wip)",
-                "route_name": "docs.gotime.guides.filtering"
+                "name": "Filtering Getting Started (wip)",
+                "route_name": "docs.gotime.guides.filtering-getting-started"
             },
             {
-                "name": "Filtering Patterns (wip)",
-                "route_name": "docs.gotime.guides.filtering-patterns"
+                "name": "Filtering How-Tos (wip)",
+                "route_name": "docs.gotime.guides.filtering-how-tos"
             },
             {
                 "name": "Nav Design Guide",

@@ -50,3 +50,19 @@ it('paginates sixteen widgets per page', function () {
 
     expect($component->instance()->items)->toHaveCount(16);
 });
+
+it('filters by status within the search results and clears', function () {
+    Widget::factory()->create(['name' => 'Sprocket one', 'status' => 'active']);
+    Widget::factory()->create(['name' => 'Sprocket two', 'status' => 'archived']);
+    Widget::factory()->create(['name' => 'Flange', 'status' => 'active']);
+
+    Livewire::test('admin::widget.index')
+        ->call('setFilter', 'status', 'active')
+        ->assertSee(['Sprocket one', 'Flange'])
+        ->assertDontSee('Sprocket two')
+        ->set('search', 'Sprocket')
+        ->assertSee('Sprocket one')
+        ->assertDontSee(['Sprocket two', 'Flange'])
+        ->call('clearAllFilters')
+        ->assertSee(['Sprocket one', 'Sprocket two']);
+});
